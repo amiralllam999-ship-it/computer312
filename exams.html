@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الامتحانات - حاسب آلي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>الامتحانات - حاسب آلي</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link">🏠 الرئيسية</a></li>
+                    <li><a href="lessons.html" class="nav-link">📚 الشرح</a></li>
+                    <li><a href="questions.html" class="nav-link">❓ الأسئلة</a></li>
+                    <li><a href="exams.html" class="nav-link active">📝 الامتحانات</a></li>
+                    <li><a href="summary.html" class="nav-link">📋 الزتونة</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <h2>📝 الامتحانات الشاملة</h2>
+            
+            <div class="exams-container">
+                <div class="exam-list">
+                    <div class="exam-card" data-exam="1">
+                        <h4>امتحان الفصل الأول</h4>
+                        <p>15 دقيقة - 6 أسئلة</p>
+                    </div>
+                    <div class="exam-card" data-exam="2">
+                        <h4>امتحان الفصل الثاني</h4>
+                        <p>15 دقيقة - 6 أسئلة</p>
+                    </div>
+                    <div class="exam-card" data-exam="3">
+                        <h4>امتحان الفصل الثالث</h4>
+                        <p>15 دقيقة - 6 أسئلة</p>
+                    </div>
+                    <div class="exam-card" data-exam="4">
+                        <h4>امتحان الفصل الرابع</h4>
+                        <p>15 دقيقة - 6 أسئلة</p>
+                    </div>
+                    <div class="exam-card" data-exam="5">
+                        <h4>امتحان شامل (1)</h4>
+                        <p>30 دقيقة - 6 أسئلة</p>
+                    </div>
+                    <div class="exam-card" data-exam="6">
+                        <h4>امتحان شامل (2)</h4>
+                        <p>30 دقيقة - 6 أسئلة</p>
+                    </div>
+                    <div class="exam-card" data-exam="7">
+                        <h4>امتحان شامل (3)</h4>
+                        <p>30 دقيقة - 6 أسئلة</p>
+                    </div>
+                    <div class="exam-card" data-exam="8">
+                        <h4>امتحان شامل (4)</h4>
+                        <p>30 دقيقة - 6 أسئلة</p>
+                    </div>
+                </div>
+                
+                <div id="exam-area" class="hidden">
+                    <div class="exam-header">
+                        <h3 id="exam-title"></h3>
+                        <div class="timer">
+                            <span>⏱️ الوقت المتبقي: </span>
+                            <span id="time-left">15:00</span>
+                        </div>
+                    </div>
+                    <div id="exam-questions"></div>
+                    <button id="submit-exam" class="submit-btn">تسليم الامتحان</button>
+                </div>
+                
+                <div id="exam-results" class="hidden">
+                    <h3>نتيجة الامتحان</h3>
+                    <div class="result-score">
+                        <span id="final-score">0</span>/6
+                    </div>
+                    <p id="result-message"></p>
+                    <button id="retry-exam">إعادة الامتحان</button>
+                </div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="questions.html" class="nav-button">← الأسئلة</a>
+                <a href="index.html" class="nav-button">🏠 الرئيسية</a>
+                <a href="summary.html" class="nav-button">الزتونة →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 حاسب آلي - الصف الثالث الإعدادي - الترم الأول</p>
+    </footer>
+
+    <script src="exams.js"></script>
+</body>
+</html>

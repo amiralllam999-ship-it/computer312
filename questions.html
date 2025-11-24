@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة - حاسب آلي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>بنك الأسئلة - حاسب آلي</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link">🏠 الرئيسية</a></li>
+                    <li><a href="lessons.html" class="nav-link">📚 الشرح</a></li>
+                    <li><a href="questions.html" class="nav-link active">❓ الأسئلة</a></li>
+                    <li><a href="exams.html" class="nav-link">📝 الامتحانات</a></li>
+                    <li><a href="summary.html" class="nav-link">📋 الزتونة</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <h2>❓ الأسئلة التفاعلية</h2>
+            
+            <div class="questions-container">
+                <div class="quiz-controls">
+                    <select id="chapter-select">
+                        <option value="all">جميع الفصول</option>
+                        <option value="chapter1">الفصل الأول: حل المشكلات</option>
+                        <option value="chapter2">الفصل الثاني: VB.NET</option>
+                        <option value="chapter3">الفصل الثالث: أدوات التحكم</option>
+                        <option value="chapter4">الفصل الرابع: نافذة الكود</option>
+                    </select>
+                    <button id="start-quiz">بدء الاختبار</button>
+                </div>
+                
+                <div id="quiz-area" class="hidden">
+                    <div class="quiz-header">
+                        <p>السؤال <span id="current-question">1</span> من <span id="total-questions">0</span></p>
+                        <p>الدرجة: <span id="score">0</span></p>
+                    </div>
+                    <div class="quiz-content">
+                        <h3 id="question-text"></h3>
+                        <div id="options-container"></div>
+                        <div id="feedback-container" class="hidden">
+                            <div id="feedback-icon"></div>
+                            <p id="feedback-text"></p>
+                            <p id="correct-answer" class="hidden"></p>
+                            <p id="explanation"></p>
+                            <button id="next-btn">السؤال التالي</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="lessons.html" class="nav-button">← الشرح</a>
+                <a href="index.html" class="nav-button">🏠 الرئيسية</a>
+                <a href="exams.html" class="nav-button">الامتحانات →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 حاسب آلي - الصف الثالث الإعدادي - الترم الأول</p>
+    </footer>
+
+    <script src="questions.js"></script>
+</body>
+</html>
